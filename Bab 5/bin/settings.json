@@ -1,0 +1,7 @@
+{
+  "java.project.sourcePaths": [
+    "5.1",
+    ".vscode"
+  ],
+  "java.project.outputPath": "bin"
+}
